@@ -44,13 +44,10 @@ A 72-page, six-chapter published report, taken from a Word manuscript to a print
 
 Every keypress plays a real recorded switch sample, rendered from a panel drawn in code, not screen-recorded. Licensed audio only. [Case study](klack/CASE-STUDY.md) · [README](klack/README.md) · source available on request.
 
-## 4 · Ring and Shift: macOS utilities in Swift
+## 4 · Side Dock: a compact macOS app launcher
 
-Ring is a liquid-glass circle dock with Dock-style magnification; Shift is its sibling. [README](ring/README.md).
+A floating control that fans your chosen apps into an arc, with pointer magnification and a draggable position. Built in Swift and AppKit; formerly Ring. [Project overview](ring/README.md) · [Public source and build instructions](https://github.com/11vinaypathak-sys/side-dock).
 
-## 5 · Day tracker: a daily and goal tracker with evidence-based load engines
-
-Training-load and adherence engines (ACWR, MacroFactor-style adjustment) behind a plain local UI. [README](daytracker/README.md).
 
 ---
 
