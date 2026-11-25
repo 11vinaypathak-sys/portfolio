@@ -61,3 +61,9 @@ Training-load and adherence engines (ACWR, MacroFactor-style adjustment) behind 
 **Measure every claim.** A render harness for stills, a check before every push, no number without a source.
 
 Everything here was built solo with AI assistance, end to end. Textures CC0 (Poly Haven). Client work shows only what the client published.
+
+## Product interaction and motion
+
+[**ShoeSwipe**](https://11vinaypathak-sys.github.io/portfolio/shoeswipe/) — A showroom experience built around quick visual choices and a personal Style ID. Visual experience, imagery and motion by Vinay Pathak.
+
+[![Three ShoeSwipe style worlds](shoeswipe/style-worlds.webp)](https://11vinaypathak-sys.github.io/portfolio/shoeswipe/)
