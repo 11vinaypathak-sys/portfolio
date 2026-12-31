@@ -64,3 +64,11 @@ Everything here was built solo with AI assistance, end to end. Textures CC0 (Pol
 [**ShoeSwipe**](https://11vinaypathak-sys.github.io/portfolio/shoeswipe/) — A showroom experience built around quick visual choices and a personal Style ID. Visual experience, imagery and motion by Vinay Pathak.
 
 [![Three ShoeSwipe style worlds](shoeswipe/style-worlds.webp)](https://11vinaypathak-sys.github.io/portfolio/shoeswipe/)
+
+## Films
+
+[**Miles Away**](films/Miles-Away.mp4) · Short film · 60 seconds
+
+[**Prabhuji**](films/Prabhuji-Reel.mp4) · Vertical reel · 28 seconds
+
+Both MP4s include stereo audio.
