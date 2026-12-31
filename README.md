@@ -67,8 +67,8 @@ Everything here was built solo with AI assistance, end to end. Textures CC0 (Pol
 
 ## Films
 
-[**Miles Away**](films/Miles-Away.mp4) · Short film · 60 seconds
+[**Miles Away**](films/Miles-Away.mp4) · [Cover JPG](films/Miles-Away.jpg) · Short film · 60 seconds
 
-[**Prabhuji**](films/Prabhuji-Reel.mp4) · Vertical reel · 28 seconds
+[**Prabhuji**](films/Prabhuji-Reel.mp4) · [Cover JPG](films/Prabhuji-Reel.jpg) · Vertical reel · 28 seconds
 
 Both MP4s include stereo audio.
